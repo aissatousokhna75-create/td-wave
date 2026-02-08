@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compte wave</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color:#131314;
+    margin: 200px;
+    padding: 50px;
+    color: #111010;
+}
+.app-header {
+    background-color: #5a35ea;
+    color: rgb(14, 11, 11);
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    margin-top: 50px;
+    border-radius: 30px;
+    margin-top: 30px;
+    ;
+}
+.balance {
+    font-size: 22px;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    background: white;
+    color: #5a35ea;
+    border-radius: 30px;
+    padding: 5px 12px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.qr-section {
+    margin-bottom: 100px;
+}
+.qr-card {
+    background-color: #61b4ff;
+    margin: 20px;
+    border-radius: 15px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 155px;
+     margin-right: 600px;
+     margin-left: 250px;
+     margin-top: 20px;
+    
+    
+}
+.qr-box img {
+    width: 150px;
+    height: 200px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-right: 800px;
+    margin: 0 ;
+    ;
+     
+}
+.qr-box p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+.penguin {
+    font-size: 70px;
+    
+}
+.menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+}
+.menu-item {
+    background-color: white;
+    border-radius: 15px;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-size: 14px;
+}
+.transactions {
+    background-color: white;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 90px;
+}
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+.transaction:last-child {
+    border-bottom: none;
+}
+.transaction p {
+    flex: 1 0 60%;
+    font-weight: bold;
+}
+.transaction small {
+    flex: 0 0 100%;
+    color: #888;
+    font-size: 12px;
+    margin-top: 3px;
+}
+.negative {
+    color: red;
+    font-weight: bold;
+}
+.positive {
+    color: green;
+    font-weight: bold;
+}
+.progress-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    color: white;
+    gap: 10px;
+    margin-right: 90px;
+    
+
+}
+.penguin {
+    font-size: 50px;
+    margin-top: 100px;
+}
+.date{
+    margin-right: 800px;
+    color: aliceblue;
+}
+
+
+
+</style>
+<body>
+    <div>
+    <div class="app-header">
+        
+        <p class="balance">3747</p>
+        <div class="date">
+            <div>26\03\2026</div>
+
+        </div>
+        <div class="progress-container">
+            <div class="dot action"><b>.</b></div>
+            <div class="dot"><b>.</b></div>
+            <div class="dot"><b>.</b></div>
+            <div class="dot"><b>.</b></div>
+            <div class="dot"><b>.</b></div>
+            <div class="eye-icon"></div>
+
+        </div>
+        <div class="qr-section">
+            <div class="qr-card">
+                <div class="qr-box">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=wallet" alt="QR Code">
+                    <p>Scanner</p>
+                </div>
+                <div class="penguin">🐧</div>
+            </div>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="menu-item">👤<p>Transfert</p></div>
+        <div class="menu-item">🛍️<p>Paiements</p></div>
+        <div class="menu-item">📱<p>Crédit</p></div>
+        <div class="menu-item">🏦<p>Banque</p></div>
+        <div class="menu-item">💳<p>Carte</p></div>
+        <div class="menu-item">🎁<p>Cadeaux</p></div>
+        <div class="menu-item">🔒<p>Coffre</p></div>
+        <div class="menu-item">🚌<p>Transport</p></div>
+    </div>
+    <div class="transactions">
+        <div class="transaction">
+            <p>Paiement Fatima Dia</p>
+            <span class="negative">-525F</span>
+            <small>02 févr., 18:09</small>
+        </div>
+        <div class="transaction">
+            <p>Dépôt</p>
+            <span class="positive">1.250F</span>
+            <small>01 févr., 14:37</small>
+        </div>
+        <div class="transaction">
+            <p>Paiement mame resto</p>
+            <span class="negative">-250F</span>
+            <small>31 janv.</small>
+        </div>
+        <div class="transaction">
+            <p>À Mouhamadou M S 77 362 35 93</p>
+            <span class="negative">-2.020F</span>
+            <small>30 janv.</small>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
